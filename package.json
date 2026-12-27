@@ -1,0 +1,21 @@
+{
+  "name": "aegis_project",
+  "version": "1.0.0",
+  "description": "AEGIS Paper Leak Protection System",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "server": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "crypto": "^1.0.1",
+    "dotenv": "^17.4.2",
+    "express": "^4.22.2",
+    "multer": "^2.2.0",
+    "socket.io": "^4.8.3"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0"
+  }
+}
